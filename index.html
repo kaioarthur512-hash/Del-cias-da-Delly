@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Delícias da Delly</title>
+
+    <meta name="description" content="Bolos artesanais feitos com carinho para seus momentos especiais.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    
+</head>
+
+<body>
+
+    <!-- AVISO SUPERIOR -->
+    <div class="announcement">
+        Bolos artesanais feitos com carinho para momentos especiais
+    </div>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+
+        <a href="#inicio" class="logo">
+            <span class="logo-img" role="img" aria-label="Logo Delícias da Delly"></span>
+
+            <span class="logo-name">
+                Delícias da Delly
+                <small>TODA HORA É HORA</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            ☰
+        </button>
+
+        <nav class="nav" id="mainNav">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- INÍCIO -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-text">
+
+                <p class="subtitle">CONFEITARIA ARTESANAL</p>
+
+                <h1>
+                    Pequenos detalhes.
+                    <em>Grandes encantos.</em>
+                </h1>
+
+                <p class="description">
+                    Bolos preparados com delicadeza, ingredientes selecionados
+                    e aquele toque especial que transforma momentos em lembranças.
+                </p>
+
+                <a href="#cardapio" class="button">
+                    Conheça nossos bolos →
+                </a>
+
+                <p class="hero-note">
+                    ✧ Feito à mão, pensado com carinho.
+                </p>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1100&q=85"
+                    alt="Bolo decorado da confeitaria"
+                >
+
+                <div class="image-label">
+                    FEITO COM AMOR ♡
+                </div>
+            </div>
+
+        </section>
+
+        <!-- DIFERENCIAIS -->
+        <section class="features">
+
+            <div>✧ Produção artesanal</div>
+            <div>♡ Ingredientes selecionados</div>
+            <div>✿ Feito para celebrar</div>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="about section" id="sobre">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85"
+                    alt="Doce artesanal"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="about-text">
+
+                <p class="subtitle">NOSSA ESSÊNCIA</p>
+
+                <h2>
+                    Mais que um bolo,
+                    <em>uma experiência doce.</em>
+                </h2>
+
+                <p>
+                    Acreditamos que os momentos mais especiais merecem
+                    sabores à altura.
+                </p>
+
+                <p>
+                    Por isso, cada criação da Delícias da Delly é preparada
+                    com atenção aos detalhes, carinho e dedicação.
+                </p>
+
+                <a href="#contato" class="text-link">
+                    Vamos adoçar seu momento? →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CARDÁPIO -->
+        <section class="menu section" id="cardapio">
+
+            <div class="section-title">
+
+                <p class="subtitle">ESCOLHA SEU FAVORITO</p>
+
+                <h2>
+                    Nosso <em>cardápio</em>
+                </h2>
+
+                <p>
+                    Monte o seu bolo do jeitinho que você gosta ou
+                    confira as delícias especiais de Natal.
+                </p>
+
+            </div>
+
+            <!-- ABAS DO CARDÁPIO -->
+            <div class="menu-tabs" role="tablist">
+                <button class="menu-tab active" role="tab" aria-selected="true" data-tab="bolos">Bolos</button>
+                <button class="menu-tab" role="tab" aria-selected="false" data-tab="natal">Especial de Natal ✦</button>
+            </div>
+
+            <!-- ============ BOLOS ============ -->
+            <div class="menu-panel active" id="painel-bolos" role="tabpanel">
+
+                <div class="price-box">
+                    <p class="price-label">Cobertura de chantilly</p>
+                    <p class="price-value">R$ 80,00 <small>o kg</small></p>
+
+                    <ul class="yield-list">
+                        <li><strong>1 kg</strong> rende 10 fatias</li>
+                        <li><strong>2 kg</strong> rende 25 fatias</li>
+                        <li><strong>3 kg</strong> rende 35 fatias</li>
+                    </ul>
+                </div>
+
+                <div class="menu-columns">
+
+                    <div class="menu-list">
+                        <h3>Massas</h3>
+                        <p class="menu-list-hint">Escolha 1 sabor</p>
+                        <ul>
+                            <li>Chiffon</li>
+                            <li>Chocolate</li>
+                            <li>Amanteigada</li>
+                            <li>Baunilha</li>
+                            <li>Red Velvet</li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-list">
+                        <h3>Recheios</h3>
+                        <p class="menu-list-hint">Escolha 2 sabores</p>
+                        <ul>
+                            <li>Brigadeiro de ninho</li>
+                            <li>Brigadeiro branco</li>
+                            <li>Brigadeiro trufado</li>
+                            <li>Mousse de abacaxi</li>
+                            <li>Mousse de morango</li>
+                            <li>Mousse de maracujá</li>
+                            <li>Coco</li>
+                            <li>Chocolate</li>
+                            <li>Doce de leite</li>
+                            <li>Ameixa</li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-list">
+                        <h3>Decoração</h3>
+                        <p class="menu-list-hint">Adicionais</p>
+                        <ul class="priced">
+                            <li><span>Morangos</span> <span>R$ 9,90</span></li>
+                            <li><span>Brigadeiro</span> <span>R$ 2,00 a unid.</span></li>
+                            <li><span>Topo de bolo</span> <span>a partir de R$ 25,00</span></li>
+                            <li><span>Geleia natural</span> <span>R$ 25,00</span></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="order-info">
+                    <p><strong>Como pedir:</strong> escolha 2 sabores de recheio e 1 sabor de massa.</p>
+                    <p>O pedido só é confirmado mediante pagamento à vista de 50% do valor.</p>
+                    <p>Aceitamos transferência, Pix e cartão de crédito.</p>
+                </div>
+
+            </div>
+
+            <!-- ============ NATAL ============ -->
+            <div class="menu-panel" id="painel-natal" role="tabpanel" hidden>
+
+                <h3 class="menu-group-title">Doces</h3>
+
+                <div class="cake-grid">
+
+                    <article class="cake-card">
+                        <div class="cake-image contain">
+                            <div class="foto foto-torta-sensacoes" role="img" aria-label="Torta Sensações com morangos"></div>
+                            <span class="tag">Natal</span>
+                        </div>
+                        <div class="cake-info">
+                            <h3>Torta Sensações</h3>
+                            <p>Base de biscoito, mousse leve de morango com pedaços de chocolate, ganache e morangos frescos para finalizar.</p>
+                            <p class="price">1 L – R$ 80,00 &nbsp;|&nbsp; 2 L – R$ 160,00</p>
+                        </div>
+                    </article>
+
+                    <article class="cake-card">
+                        <div class="cake-image">
+                            <div class="foto foto-torta-limao" role="img" aria-label="Torta de limão"></div>
+                            <span class="tag">Natal</span>
+                        </div>
+                        <div class="cake-info">
+                            <h3>Torta de Limão</h3>
+                            <p>Base de biscoito, mousse cremosa de limão e chantilly leve.</p>
+                            <p class="price">1 L – R$ 80,00 &nbsp;|&nbsp; 2 L – R$ 160,00</p>
+                        </div>
+                    </article>
+
+                    <article class="cake-card">
+                        <div class="cake-image contain">
+                            <div class="foto foto-torta-maracuja" role="img" aria-label="Torta de maracujá"></div>
+                            <span class="tag">Natal</span>
+                        </div>
+                        <div class="cake-info">
+                            <h3>Torta de Maracujá</h3>
+                            <p>Base de biscoito, mousse cremosa de maracujá e chantilly leve.</p>
+                            <p class="price">1 L – R$ 80,00 &nbsp;|&nbsp; 2 L – R$ 160,00</p>
+                        </div>
+                    </article>
+
+                    <article class="cake-card">
+                        <div class="cake-image">
+                            <div class="foto foto-torta-holandesa" role="img" aria-label="Torta holandesa"></div>
+                            <span class="tag">Natal</span>
+                        </div>
+                        <div class="cake-info">
+                            <h3>Torta Holandesa</h3>
+                            <p>Creme delicado, ganache de chocolate e borda crocante de biscoitos.</p>
+                            <p class="price">1 L – R$ 80,00 &nbsp;|&nbsp; 2 L – R$ 160,00</p>
+                        </div>
+                    </article>
+
+                    <article class="cake-card">
+                        <div class="cake-image contain">
+                            <div class="foto foto-bombom-uva" role="img" aria-label="Bombom de uva"></div>
+                            <span class="tag">Natal</span>
+                        </div>
+                        <div class="cake-info">
+                            <h3>Bombom de Uva</h3>
+                            <p>Uvas frescas envoltas em creme suave e cobertura de chocolate.</p>
+                            <p class="price">1 L – R$ 80,00 &nbsp;|&nbsp; 2 L – R$ 160,00</p>
+                        </div>
+                    </article>
+
+                    <article class="cake-card">
+                        <div class="cake-image">
+                            <div class="foto foto-delicia-abacaxi" role="img" aria-label="Delícia de abacaxi"></div>
+                            <span class="tag">Natal</span>
+                        </div>
+                        <div class="cake-info">
+                            <h3>Delícia de Abacaxi</h3>
+                            <p>Creme delicado com abacaxi fresquinho e coco ralado.</p>
+                            <p class="price">1 L – R$ 80,00 &nbsp;|&nbsp; 2 L – R$ 160,00</p>
+                        </div>
+                    </article>
+
+                    <article class="cake-card">
+                        <div class="cake-image">
+                            <div class="foto foto-pudim-geladeira" role="img" aria-label="Pudim de geladeira"></div>
+                            <span class="tag">Natal</span>
+                        </div>
+                        <div class="cake-info">
+                            <h3>Pudim de Geladeira</h3>
+                            <p>Textura lisinha e cremosa, sem ovos, com calda de caramelo.</p>
+                            <p class="price">8 a 10 fatias – R$ 65,00</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <h3 class="menu-group-title">Salgadas</h3>
+
+                <div class="cake-grid">
+
+                    <article class="cake-card">
+                        <div class="cake-image">
+                            <div class="foto foto-salpicao" role="img" aria-label="Salpicão"></div>
+                            <span class="tag">Natal</span>
+                        </div>
+                        <div class="cake-info">
+                            <h3>Salpicão</h3>
+                            <p>Frango desfiado, legumes frescos, molho cremoso e batata palha crocante.</p>
+                            <p class="price">P (1 L) – R$ 80,00 &nbsp;|&nbsp; G (2 L) – R$ 160,00</p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <p class="menu-note">
+                Faça seu pedido pelo WhatsApp: (62) 9 9956-8811
+            </p>
+
+        </section>
+
+        <!-- FRASE ESPECIAL -->
+        <section class="quote">
+
+            <span>“</span>
+
+            <h2>
+                Todo momento especial merece
+                <em>um toque de doçura.</em>
+            </h2>
+
+            <p>COM AMOR, DELÍCIAS DA DELLY</p>
+
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contact section" id="contato">
+
+            <div class="contact-box">
+
+                <p class="subtitle">VAMOS CONVERSAR?</p>
+
+                <h2>
+                    Seu próximo momento especial
+                    começa <em>aqui.</em>
+                </h2>
+
+                <p>
+                    Conte para nós o que você está imaginando.
+                    Será um prazer ajudar a escolher o bolo perfeito
+                    para sua comemoração.
+                </p>
+
+                <a
+                    href="#"
+                    class="button whatsapp-link"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    Pedir pelo WhatsApp ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/index.js" defer></script>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <a href="#inicio" class="logo">
+            <span class="logo-img" role="img" aria-label="Logo Delícias da Delly"></span>
+            <span class="logo-name">
+                Delícias da Delly
+                <small>TODA HORA É HORA</small>
+            </span>
+        </a>
+
+        <p>© <span id="currentYear"></span> Delícias da Delly · (62) 9 9956-8811</p>
+
+    </footer>
+
+    <a href="#" class="floating-whatsapp whatsapp-link" target="_blank" rel="noopener">
+        WhatsApp
+    </a>
+
+</body>
+</html>
